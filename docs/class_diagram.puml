@@ -1,0 +1,95 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+package model {
+  class Book {
+    -isbn: String
+    -title: String
+    -author: String
+    -genre: String
+    -available: boolean
+    +Book(isbn, title, author, genre)
+    +Book(isbn, title, author)
+    +getIsbn(): String
+    +isAvailable(): boolean
+    +setAvailable(boolean)
+  }
+  class Member {
+    -memberId: String
+    -name: String
+    -contact: String
+    -borrowedBooks: List<Book>
+    +{static} MAX_BOOKS: int = 3
+    +hasReachedLimit(): boolean
+    +addBorrowedBook(Book)
+    +removeBorrowedBook(Book)
+  }
+  class Loan {
+    -borrowDate: LocalDate
+    -dueDate: LocalDate
+    -returnDate: LocalDate
+    +isActive(): boolean
+    +isOverdue(today): boolean
+  }
+}
+
+package repository {
+  class BookRepository {
+    +save(Book)
+    +findByIsbn(String): Book
+    +findAll(): List<Book>
+  }
+  class MemberRepository {
+    +save(Member)
+    +findById(String): Member
+    +findAll(): List<Member>
+  }
+}
+
+package service {
+  class Library {
+    +addBook(Book)
+    +registerMember(Member)
+    +searchBooks(keyword): List<Book>
+    +searchBooks(title, author): List<Book>
+    +borrowBook(memberId, isbn): Loan
+    +returnBook(memberId, isbn): Loan
+    +getOverdueLoans(today): List<Loan>
+  }
+  class FineCalculator {
+    +calculate(due, returned): double
+  }
+}
+
+package ui {
+  class MenuController
+  class ConsoleInput
+  class ConsolePrinter
+}
+
+package util {
+  class Validator
+  class SampleDataLoader
+}
+
+package exception {
+  class LibraryException
+}
+
+class LibrarySystem
+
+Library o-- BookRepository
+Library o-- MemberRepository
+Library --> FineCalculator
+Library "1" o-- "*" Loan
+Loan --> Book
+Loan --> Member
+Member "1" o-- "0..3" Book
+Library ..> LibraryException
+MenuController --> Library
+MenuController --> ConsoleInput
+MenuController --> ConsolePrinter
+ConsoleInput ..> Validator
+SampleDataLoader --> Library
+LibrarySystem ..> MenuController
+@enduml

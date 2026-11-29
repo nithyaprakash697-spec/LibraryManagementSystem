@@ -1,0 +1,29 @@
+PASS  TC01 books are added
+PASS  TC02 duplicate ISBN is rejected
+PASS  TC03 search by title finds 2 'java' books
+PASS  TC04 search by author is case-insensitive
+PASS  TC05 search with no match returns empty
+PASS  TC06 overloaded search (title + author)
+PASS  TC07 borrow makes book unavailable
+PASS  TC08 due date is 14 days later
+PASS  TC09 member list updated
+PASS  TC10 return makes book available again
+PASS  TC11 member list cleared after return
+PASS  TC12 borrowing an unavailable book is rejected
+PASS  TC13 4th book is rejected (limit is 3)
+PASS  TC14 returning a book not borrowed is rejected
+PASS  TC15 fine = 6 days x Rs. 5 = Rs. 30
+PASS  TC16 no fine when returned on due date
+PASS  TC17 not overdue on due date
+PASS  TC18 overdue one day after due date
+PASS  TC19 valid ISBN-13 accepted
+PASS  TC20 invalid ISBN rejected
+PASS  TC21 valid member ID accepted
+PASS  TC22 invalid member ID rejected
+PASS  TC23 phone contact accepted
+PASS  TC24 email contact accepted
+PASS  TC25 bad contact rejected
+PASS  TC26 unknown member is rejected
+PASS  TC27 unknown book is rejected
+
+Result: 27 passed, 0 failed

@@ -1,0 +1,343 @@
+Loaded 8 books and 3 members from sample data.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== ALL BOOKS ===
+ISBN: 978-3-16-148410-0
+Title: Java Programming Guide
+Author: John Smith
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-262-03384-8
+Title: Introduction to Algorithms
+Author: Thomas Cormen
+Genre: Computer Science
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-468599-1
+Title: Effective Java
+Author: Joshua Bloch
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-1-56619-909-4
+Title: Clean Code
+Author: Robert Martin
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-235088-4
+Title: Head First Java
+Author: Kathy Sierra
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-06-112008-4
+Title: To Kill a Mockingbird
+Author: Harper Lee
+Genre: Fiction
+Status: Available
+----------------------------------------
+ISBN: 978-0-7432-7356-5
+Title: The Alchemist
+Author: Paulo Coelho
+Genre: Fiction
+Status: Available
+----------------------------------------
+ISBN: 978-0-14-303943-3
+Title: Wings of Fire
+Author: APJ Abdul Kalam
+Genre: Biography
+Status: Available
+----------------------------------------
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== ADD NEW BOOK ===
+Enter ISBN: Enter Title: Enter Author: Enter Genre: [OK] Book added successfully!
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== REGISTER NEW MEMBER ===
+Enter Member ID (example M001): Enter Name: Enter Contact (phone or email): Invalid contact. Use a 10-digit phone number or an email address.
+Enter Contact (phone or email): [OK] Member registered successfully!
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== SEARCH BOOKS ===
+Enter title or author keyword: 
+Search Results:
+ISBN: 978-3-16-148410-0
+Title: Java Programming Guide
+Author: John Smith
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-468599-1
+Title: Effective Java
+Author: Joshua Bloch
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-235088-4
+Title: Head First Java
+Author: Kathy Sierra
+Genre: Programming
+Status: Available
+----------------------------------------
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== BORROW BOOK ===
+Enter Member ID: Enter Book ISBN: [OK] Book borrowed successfully!
+Member: Alice Johnson
+Book: Java Programming Guide
+Borrowed on: 2026-11-29
+Due Date: 2026-12-13
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== BORROW BOOK ===
+Enter Member ID: Enter Book ISBN: [ERROR] "Java Programming Guide" is already borrowed.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== AVAILABLE BOOKS ===
+ISBN: 978-0-262-03384-8
+Title: Introduction to Algorithms
+Author: Thomas Cormen
+Genre: Computer Science
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-468599-1
+Title: Effective Java
+Author: Joshua Bloch
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-1-56619-909-4
+Title: Clean Code
+Author: Robert Martin
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-235088-4
+Title: Head First Java
+Author: Kathy Sierra
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-06-112008-4
+Title: To Kill a Mockingbird
+Author: Harper Lee
+Genre: Fiction
+Status: Available
+----------------------------------------
+ISBN: 978-0-7432-7356-5
+Title: The Alchemist
+Author: Paulo Coelho
+Genre: Fiction
+Status: Available
+----------------------------------------
+ISBN: 978-0-14-303943-3
+Title: Wings of Fire
+Author: APJ Abdul Kalam
+Genre: Biography
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-110362-7
+Title: The C Programming Language
+Author: Brian Kernighan
+Genre: Programming
+Status: Available
+----------------------------------------
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== RETURN BOOK ===
+Enter Member ID: Enter Book ISBN: [OK] Book returned successfully!
+Member: Alice Johnson
+Book: Java Programming Guide
+Returned on: 2026-11-29
+Returned on time. No fine.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== ALL MEMBERS ===
+Member ID: M001
+Name: Alice Johnson
+Contact: 9876543210
+Books Borrowed: 0
+----------------------------------------
+Member ID: M002
+Name: Rahul Kumar
+Contact: rahul.kumar@example.com
+Books Borrowed: 0
+----------------------------------------
+Member ID: M003
+Name: Priya Nair
+Contact: 9123456780
+Books Borrowed: 0
+----------------------------------------
+Member ID: M004
+Name: Asha Menon
+Contact: asha@example.com
+Books Borrowed: 0
+----------------------------------------
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== LIBRARY REPORT (2026-11-29) ===
+Total books:      9
+Available books:  9
+Borrowed books:   0
+Total members:    4
+Active loans:     0
+Fines collected:  Rs. 0.00
+
+Overdue books:
+No overdue books.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+=== ADD NEW BOOK ===
+Enter ISBN: Invalid ISBN. Use 10 or 13 digits, hyphens allowed.
+Enter ISBN: Enter Title: Enter Author: Enter Genre: [ERROR] A book with ISBN 978-3-16-148410-0 already exists.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: [ERROR] Invalid choice. Please enter a number from 0 to 9.
+
+=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Reports
+0. Exit
+Enter your choice: 
+Thank you for using the Library Management System. Goodbye!
